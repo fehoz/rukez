@@ -1,6 +1,6 @@
 # rukez
 
-This repository holds rukez, a dependency-free Python helper that makes escape fix on CSV files predictable.
+With a default limit of 5572 findings, rukez runs escape fix checks on CSV files and prints findings you can diff; it is plain Python with no dependencies.
 
 rukez: compact csv utility for escape fix (python)
 
@@ -28,7 +28,7 @@ status = run(["--report", "data.csv"])
 print(status)
 ```
 
-Exit status is 0 when every row passes, 1 when something needs attention, 4 on bad input.
+Exit status is 0 when every row passes, 1 when something needs attention, 2 on bad input.
 
 ## Edge cases it handles
 
